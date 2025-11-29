@@ -67,29 +67,49 @@ export default function Footer() {
               <ul className={styles.linkList}>
                 <li className={styles.linkItem}>
                   <a href="/treatments" className={styles.link}>
-                    General Dentistry
+                    Dental Implants
                   </a>
                 </li>
                 <li className={styles.linkItem}>
                   <a href="/treatments" className={styles.link}>
-                    Cosmetic Dentistry
+                    Dental Services
                   </a>
                 </li>
                 <li className={styles.linkItem}>
                   <a href="/treatments" className={styles.link}>
-                    Restorative Dentistry
+                    Facial Cosmetic Services
+                  </a>
+                </li>
+                {/* <li className={styles.linkItem}>
+                  <a href="/treatments" className={styles.link}>
+                    Hair Care Services
+                  </a>
+                </li> */}
+                <li className={styles.linkItem}>
+                  <a href="/treatments" className={styles.link}>
+                    Facial Boosters
                   </a>
                 </li>
                 <li className={styles.linkItem}>
                   <a href="/treatments" className={styles.link}>
-                    Orthodontics
+                    Lip Color Correction
                   </a>
                 </li>
                 <li className={styles.linkItem}>
                   <a href="/treatments" className={styles.link}>
-                    Pediatric Dentistry
+                    Advanced Hair Transplantation
                   </a>
                 </li>
+                <li className={styles.linkItem}>
+                  <a href="/treatments" className={styles.link}>
+                    Advanced Laser therapy for Hair regrowth
+                  </a>
+                </li>
+                {/* <li className={styles.linkItem}>
+                  <a href="/treatments" className={styles.link}>
+                    Teeth Whitening and filling
+                  </a>
+                </li> */}
               </ul>
             </div>
 
@@ -104,10 +124,10 @@ export default function Footer() {
                   </div>
                   <div className={styles.contactText}>
                     <a
-                      href="mailto:ratnamdentalcare1@gmail.com"
+                      href="mailto:ratnamdentalcare@gmail.com"
                       className={styles.contactLink}
                     >
-                      ratnamdentalcare1@gmail.com
+                      ratnamdentalcare@gmail.com
                     </a>
                   </div>
                 </div>
@@ -118,8 +138,12 @@ export default function Footer() {
                     <Phone size={20} color="white" />
                   </div>
                   <div className={styles.contactText}>
-                    <a href="tel:+919030655888" className={styles.contactLink}>
-                      +91-9030655888
+                    <a href="tel:+916302256771" className={styles.contactLink}>
+                      +91 63022 36774
+                    </a>
+                    <span>, </span>
+                    <a href="tel:+918374062647" className={styles.contactLink}>
+                      +91 83740 82674
                     </a>
                   </div>
                 </div>
@@ -130,9 +154,14 @@ export default function Footer() {
                     <MapPin size={20} color="white" />
                   </div>
                   <div className={styles.contactText}>
-                    Plot No.117, Ratnam Polyclinics, <br />
-                    Telecom Nagar, Gachibowli, <br />
-                    Hyderabad, Telangana-500032.
+                    Dr. Rathan’s Dental Implants, Facial Cosmetic and Hair
+                    Transplantation Clinic
+                    <br />
+                    38/121-37/A, 1st Floor,
+                    <br />
+                    Govindu Residency,Beside Apollo Pharmacy,
+                    <br />
+                    Rayachoti, Annamayya District.
                   </div>
                 </div>
               </div>

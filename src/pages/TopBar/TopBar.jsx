@@ -58,7 +58,7 @@ export default function TopBar() {
         <div className={styles.topStripContainer}>
           <div className={styles.contactInfo}>
             <a
-              href="mailto:ratnamdentalcare1@gmail.com"
+              href="mailto:ratnamdentalcare@gmail.com"
               className={styles.contactItem}
             >
               <Mail size={16} />
@@ -66,7 +66,7 @@ export default function TopBar() {
             </a>
             <a href="tel:+919030655888" className={styles.contactItem}>
               <Phone size={16} />
-              <span>+91-9030655888</span>
+              <span>+91-6302236774</span>
             </a>
           </div>
 
@@ -74,7 +74,11 @@ export default function TopBar() {
             <a href="https://facebook.com" target="_blank" rel="noreferrer">
               <Facebook size={18} />
             </a>
-            <a href="https://whatsapp.com" target="_blank" rel="noreferrer">
+            <a
+              href="https://wa.me/916302236774"
+              target="_blank"
+              rel="noreferrer"
+            >
               <MessageCircle size={18} />
             </a>
             <a href="https://instagram.com" target="_blank" rel="noreferrer">
@@ -101,7 +105,7 @@ export default function TopBar() {
           >
             <img
               src="/images/logo.webp"
-              alt="Yash Denti Care Logo"
+              alt="ratnam Denti Care Logo"
               className={styles.mainLogo}
             />
           </div>

@@ -7,17 +7,17 @@ const defaultCards = [
   {
     id: 1,
     title:
-      "Gachibowli Pediatric Dentist Caring for Baby Teeth & Childhood Dental Health",
+      "Kadapa Pediatric Dentist Caring for Baby Teeth & Childhood Dental Health",
     image: "/images/blog/Blog1.webp",
   },
   {
     id: 2,
-    title: "Children’s Dental Care in Gachibowli Keeping Baby Teeth Healthy",
+    title: "Children’s Dental Care in Kadapa Keeping Baby Teeth Healthy",
     image: "/images/blog/Blog2.webp",
   },
   {
     id: 3,
-    title: "Best Pediatric Dentist in Gachibowli Expert Dental Care for Kids",
+    title: "Best Pediatric Dentist in Kadapa Expert Dental Care for Kids",
     image: "/images/blog/Blog3.webp",
   },
   {

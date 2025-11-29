@@ -24,7 +24,7 @@ const testimonials = [
   {
     id: 4,
     name: "Rahul Vemula",
-    text: "Rahul's Teeth Cleaning \"Got my teeth cleaned by the best dentist in Hyderabad. Very professional!",
+    text: "Rahul's Teeth Cleaning \"Got my teeth cleaned by the best dentist in Kadapa. Very professional!",
     rating: 5,
   },
   // Add more if needed to fill width before duplication

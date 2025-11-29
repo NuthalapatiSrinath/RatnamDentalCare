@@ -44,12 +44,12 @@ export default function HomePage() {
             <h2 className={styles.welcomeText}>Welcome To Ratnam Denti Care</h2>
             <h1 className={styles.mainHeading}>
               Your Gateway to Premier Dental Care in{" "}
-              <span className={styles.highlight}>Hyderabad,Gachibowli</span>
+              <span className={styles.highlight}>Kadapa</span>
             </h1>
             <p className={styles.description}>
-              For the best dental service in Hyderabad, Ratnam Denti Care is
-              your trusted destination. Our skilled specialists provide
-              exceptional dental care, conveniently located for all your needs.
+              For the best dental service in Kadapa, Ratnam Denti Care is your
+              trusted destination. Our skilled specialists provide exceptional
+              dental care, conveniently located for all your needs.
             </p>
           </div>
 

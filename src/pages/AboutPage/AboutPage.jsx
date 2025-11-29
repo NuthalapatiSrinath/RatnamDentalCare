@@ -29,27 +29,27 @@ export default function AboutPage() {
       {/* ⭐ REUSABLE SECTION */}
       <SideBySideSection
         title="About Us"
-        subtitle="Why Yash Denti Care?"
+        subtitle="Why Ratnam Denti Care?"
         content="
-         At Yash Denti Care, we take pride in offering world-class dental treatments backed by cutting-edge technology and a patient-first approach. Recognized as the Best Dental Clinic in Hyderabad, we are dedicated to ensuring every patient receives personalized, comfortable, and results-driven dental care. Whether you're searching for a Dental Hospital Near You or a trusted team for long-term oral health, Yash Denti Care remains the preferred choice.
+         At Ratnam Denti Care, we take pride in offering world-class dental treatments backed by cutting-edge technology and a patient-first approach. Recognized as the Best Dental Clinic in Kadapa, we are dedicated to ensuring every patient receives personalized, comfortable, and results-driven dental care. Whether you're searching for a Dental Hospital Near You or a trusted team for long-term oral health, RatnamDenti Care remains the preferred choice.
 
  Every aspect of your visit is designed to provide safety, convenience, and exceptional care. No matter the procedure—routine checkups, cosmetic enhancements, orthodontic treatments, implants, or full-mouth rehabilitation—you can rely on us for precision, safety, and excellence.
 
- That’s why Yash Denti Care offers transparent consultation, ethical treatment planning, and long-lasting solutions tailored to your needs. When you require the expertise of a Dental Specialist in Hyderabad, our highly skilled team ensures you are in the best hands.
+ That’s why Ratnam Denti Care offers transparent consultation, ethical treatment planning, and long-lasting solutions tailored to your needs. When you require the expertise of a Dental Specialist in Kadapa, our highly skilled team ensures you are in the best hands.
 
         "
-        imageSrc="/images/Yashcare.webp"
+        imageSrc="/images/Ratnamcare.webp"
       />
 
       {/* ⭐ FULL-WIDTH CONTENT */}
       <div className={styles.fullContent}>
         <h3>Renowned Dental Specialists:</h3>
         <p>
-          Our dental team in Hyderabad comprises seasoned experts in various
-          dental disciplines. From general dentistry to specialized procedures,
-          our specialists possess the expertise and experience to deliver the
-          highest quality of care. When you need a Dental Specialist in
-          Hyderabad, we've got you covered.
+          Our dental team in Kadapa comprises seasoned experts in various dental
+          disciplines. From general dentistry to specialized procedures, our
+          specialists possess the expertise and experience to deliver the
+          highest quality of care. When you need a Dental Specialist in Kadapa,
+          we've got you covered.
         </p>
 
         <h3>Cutting-Edge Facilities:</h3>
@@ -78,7 +78,7 @@ export default function AboutPage() {
           comprehensive range of dental services under one roof. Whether you
           need a dental cleaning, teeth whitening, dental implants, orthodontic
           treatment, or any other dental service, we've got you covered as the
-          Best Dental Service in Hyderabad.
+          Best Dental Service in Kadapa.
         </p>
 
         <h3>Patient-Centric Approach:</h3>
@@ -90,10 +90,10 @@ export default function AboutPage() {
           living up to our reputation as the Best Dental Hospital Near You.
         </p>
 
-        <h3>Finding the Best Dental Specialist in Hyderabad:</h3>
+        <h3>Finding the Best Dental Specialist in Kadapa:</h3>
         <p>
-          Searching for a dental specialist in Hyderabad? Your search ends here
-          at Yash Denti Care. Our clinic is home to some of the finest dental
+          Searching for a dental specialist in Kadapa? Your search ends here at
+          Ratnam Denti Care. Our clinic is home to some of the finest dental
           specialists in the city, including orthodontists, periodontists,
           endodontists, prosthodontists, and more. With their extensive training
           and experience, our specialists offer compassionate and effective
@@ -106,11 +106,11 @@ export default function AboutPage() {
         <p>
           We appreciate that accessibility is paramount when it comes to dental
           care. Our strategic location ensures that patients from all corners of
-          Hyderabad and its neighboring areas can easily access our top-notch
+          Kadapa and its neighboring areas can easily access our top-notch
           dental services. When searching for the Best Dental Clinic Near Me or
-          the Best Dental Hospital Near You, Yash Denti Care stands as the ideal
-          choice, guaranteeing that you can effortlessly avail our superior
-          dental services whenever the need arises.
+          the Best Dental Hospital Near You, Ratnam Denti Care stands as the
+          ideal choice, guaranteeing that you can effortlessly avail our
+          superior dental services whenever the need arises.
         </p>
       </div>
     </div>

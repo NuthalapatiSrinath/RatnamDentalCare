@@ -4,11 +4,11 @@ import styles from "../../pages/TreatmentItem/TreatmentItem.module.css";
 /**
  * TreatmentItem
  * Props:
- *  - title: string
- *  - content: string (HTML allowed)
- *  - imageSrc: string (url)
- *  - imageAlt: string
- *  - imagePosition: "left" | "right"
+ * - title: string
+ * - content: string (HTML allowed)
+ * - imageSrc: string (url)
+ * - imageAlt: string
+ * - imagePosition: "left" | "right"
  */
 export default function TreatmentItem({
   title,

@@ -12,8 +12,9 @@ import styles from "./ContactUsPage.module.css";
 export default function ContactUsPage() {
   const [showToast, setShowToast] = useState(false);
 
+  // Updated query to match the new address
   const query =
-    "Plot no.117, yashpolyclinics, telecom nagar, Gachibowli, Hyderabad, Telangana-500032";
+    "Dr. Rathan’s Dental Implants, Facial Cosmetic and Hair Transplantation Clinic 38/121-37/A, 1st Floor, Govindu Residency, Beside Apollo Pharmacy, Rayachoti, Annamayya District";
   const embedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(
     query
   )}&t=&z=13&ie=UTF8&iwloc=&output=embed`;
@@ -158,8 +159,14 @@ export default function ContactUsPage() {
             <div className={styles.infoBody}>
               <h3 className={styles.infoTitle}>Office Address</h3>
               <p className={styles.infoText}>
-                Plot no.117, yashpolyclinics, telecom nagar, Gachibowli,
-                Hyderabad, Telangana-500032
+                Dr. Rathan’s Dental Implants, Facial Cosmetic and Hair
+                Transplantation Clinic
+                <br />
+                38/121-37/A, 1st Floor,
+                <br />
+                Govindu Residency, Beside Apollo Pharmacy,
+                <br />
+                Rayachoti, Annamayya District.
               </p>
             </div>
           </div>
@@ -230,7 +237,7 @@ export default function ContactUsPage() {
             </div>
             <div className={styles.infoBody}>
               <h3 className={styles.infoTitle}>Message Us</h3>
-              <p className={styles.infoText}>yashdenticare1@gmail.com</p>
+              <p className={styles.infoText}>ratnamdentalcare@gmail.com</p>
             </div>
           </div>
         </aside>

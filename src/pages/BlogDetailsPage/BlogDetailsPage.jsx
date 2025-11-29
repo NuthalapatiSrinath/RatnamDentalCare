@@ -9,17 +9,17 @@ const blogData = [
   {
     id: 1,
     title:
-      "Gachibowli Pediatric Dentist Caring for Baby Teeth & Childhood Dental Health",
+      "Kadapa Pediatric Dentist Caring for Baby Teeth & Childhood Dental Health",
     image: "/images/blog/Blog1.webp",
   },
   {
     id: 2,
-    title: "Children’s Dental Care in Gachibowli Keeping Baby Teeth Healthy",
+    title: "Children’s Dental Care in Kadapa Keeping Baby Teeth Healthy",
     image: "/images/blog/Blog2.webp",
   },
   {
     id: 3,
-    title: "Best Pediatric Dentist in Gachibowli Expert Dental Care for Kids",
+    title: "Best Pediatric Dentist in Kadapa Expert Dental Care for Kids",
     image: "/images/blog/Blog3.webp",
   },
   {
@@ -94,17 +94,17 @@ export default function BlogDetailsPage() {
             <div className={styles.articleText}>
               <p>
                 Looking for a trustworthy{" "}
-                <strong>children's dentist in Gachibowli, Hyderabad</strong> who
-                truly understands kids? Whether your child is due for their
-                first dental checkup or needs specialized care, finding the
-                right pediatric dental expert can make all the difference not
-                just in their oral health, but in how they feel about the
-                dentist for life.
+                <strong>children's dentist in Kadapa</strong> who truly
+                understands kids? Whether your child is due for their first
+                dental checkup or needs specialized care, finding the right
+                pediatric dental expert can make all the difference not just in
+                their oral health, but in how they feel about the dentist for
+                life.
               </p>
               <p>
                 In this guide, we'll explore why a pediatric dentist is so
                 essential, what services you can expect, and how to choose the
-                best clinic in Gachibowli for your little one.
+                best clinic in Kadapa for your little one.
               </p>
 
               <h3 className={styles.sectionHeading}>
@@ -147,7 +147,7 @@ export default function BlogDetailsPage() {
               </ul>
 
               <h2 className={styles.articleTitle} style={{ marginTop: "40px" }}>
-                How to Choose the Right Children’s Dentist in Gachibowli
+                How to Choose the Right Children’s Dentist in Kadapa
               </h2>
               <p>
                 There’s no shortage of options but not all dentists are created

@@ -4,68 +4,67 @@ import {
   Activity,
   Hammer,
   Stethoscope,
-  HeartPulse,
+  Sparkles,
   Scissors,
 } from "lucide-react";
-// Note: Lucide doesn't have specific 'tooth' icons, so I'm using metaphors.
-// For a real project, you should import custom SVGs here.
+// Note: Added 'Sparkles' to imports for Cosmetic/Skin services
 import styles from "./ServicesSection.module.css";
 
 const services = [
   {
     id: 1,
-    title: "General Dentistry",
+    title: "Advanced Dental Solutions",
     description:
-      "We offer check-ups, cleanings, fillings, extractions, and more. Our caring team ensures complete dental care for all ages using the latest tools and techniques to keep your smile healthy and bright.",
-    icon: <Smile size={48} strokeWidth={1.5} />,
-    link: "/services/general",
+      "Experience cutting-edge care with Dental Implants, Dental Lasers, and high-quality Zirconia & Ceramic fixed teeth for durable, natural-looking restoration.",
+    icon: <Activity size={48} strokeWidth={1.5} />,
+    link: "/services/advanced-dental",
   },
   {
     id: 2,
-    title: "Teeth Whitening",
+    title: "General & Orthodontics",
     description:
-      "Brighten your smile safely with our whitening treatments. Choose in-office or take-home options for visible results. We ensure a comfortable experience and long-lasting shine.",
-    icon: <Activity size={48} strokeWidth={1.5} />, // Placeholder for Whitening
-    link: "/services/whitening",
+      "Comprehensive care including Invisible Aligners, Dental Braces, Root Canal Treatments, Teeth Whitening, Scaling, Bleaching, and composite Fillings.",
+    icon: <Smile size={48} strokeWidth={1.5} />,
+    link: "/services/general-ortho",
   },
   {
     id: 3,
-    title: "Fillings",
+    title: "Maxillofacial Surgery",
     description:
-      "Restore your teeth with strong, natural-looking fillings. We use high-quality materials to repair cavities and damage, providing lasting results and comfort while maintaining beauty.",
-    icon: <Hammer size={48} strokeWidth={1.5} />, // Placeholder for Repair
-    link: "/services/fillings",
+      "Expert surgical treatments for complex conditions including Jaw Fractures, Tumors and Cysts of Jaws, Oral Cancer, and Temporomandibular Joint (TMJ) problems.",
+    icon: <Stethoscope size={48} strokeWidth={1.5} />,
+    link: "/services/surgery",
   },
   {
     id: 4,
-    title: "Root Canal Treatment",
+    title: "Facial Contouring & Lifting",
     description:
-      "Save infected teeth with our gentle root canal treatment. We remove the infection, relieve pain, and protect your tooth with precision and care—preserving your natural smile.",
-    icon: <Stethoscope size={48} strokeWidth={1.5} />,
-    link: "/services/root-canal",
+      "Reshape and define your features with Facial Contouring, Asymmetry Correction, Rhinoplasty (Aesthetic & Functional), and Non-surgical Face Lifting with threads.",
+    icon: <Hammer size={48} strokeWidth={1.5} />,
+    link: "/services/facial-contouring",
   },
   {
     id: 5,
-    title: "Periodontics",
+    title: "Skin Rejuvenation & Aesthetics",
     description:
-      "Protect your gums with expert periodontal care. We treat gum disease through scaling, root planing, and maintenance therapy to prevent tooth loss and support your oral health.",
-    icon: <HeartPulse size={48} strokeWidth={1.5} />,
-    link: "/services/periodontics",
+      "Revitalize your look with Botox Fillers, Hydrafacial, Oxygen & Carbon Facials, Facial Boosters, Permanent Eyebrows, Lip Color Correction, and BB Glow.",
+    icon: <Sparkles size={48} strokeWidth={1.5} />,
+    link: "/services/skin-aesthetics",
   },
   {
     id: 6,
-    title: "Wisdom Tooth Extraction",
+    title: "Hair Care Services",
     description:
-      "Remove impacted or painful wisdom teeth with ease. Our skilled team uses safe, modern methods to ensure a smooth, stress-free extraction and quick recovery.",
+      "Restore confidence with Advanced Hair Transplantation, PRP-PRF & GFC Treatments for regrowth, and Advanced Laser Therapy for hair restoration.",
     icon: <Scissors size={48} strokeWidth={1.5} />,
-    link: "/services/extraction",
+    link: "/services/hair-care",
   },
 ];
 
 export default function ServicesSection() {
   const handleMoreClick = () => {
     console.log("Navigate to all treatments page");
-    // window.location.href = "/services";
+    window.location.href = "/treatments";
   };
 
   return (
